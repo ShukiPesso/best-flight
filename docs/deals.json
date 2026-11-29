@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T12:07:46+00:00",
+ "generated_at": "2026-11-29T12:21:05+00:00",
  "demo": false,
  "currency": "ILS",
  "family_size": 5,
@@ -11,8 +11,8 @@
   "flex_min_saving_pct": 15
  },
  "window": [
-  "2027-05-28",
-  "2027-06-28"
+  "2027-05-29",
+  "2027-06-29"
  ],
  "shabbat": {
   "arrive_before_candles_hours": 3,
@@ -24,7 +24,7 @@
  "providers": [
   {
    "name": "serpapi",
-   "searches": 2,
+   "searches": 1,
    "verifies": 0
   }
  ],

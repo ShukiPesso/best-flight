@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:25:03+00:00",
+ "generated_at": "2026-12-06T12:21:29+00:00",
  "demo": false,
  "currency": "ILS",
  "family_size": 5,
@@ -11,8 +11,8 @@
   "flex_min_saving_pct": 15
  },
  "window": [
-  "2027-06-05",
-  "2027-07-05"
+  "2027-06-06",
+  "2027-07-06"
  ],
  "shabbat": {
   "arrive_before_candles_hours": 3,
@@ -38,7 +38,7 @@
     "days": 3,
     "nights": 2,
     "in_range": true,
-    "price_pp": 1289,
+    "price_pp": 1328,
     "verified": false,
     "check_site": [
      "Arkia"
@@ -59,7 +59,7 @@
       "IZ 741"
      ],
      "aircraft": "Airbus A320",
-     "price": 620.0,
+     "price": 659.0,
      "currency": "ILS",
      "seller": null,
      "seller_is_airline": null,
@@ -74,9 +74,7 @@
        "Ticket changes for a fee"
       ]
      },
-     "checked_at": "2026-11-26T21:12:53+00:00",
-     "verified_at": "2026-11-26T21:15:40.221904+00:00",
-     "google_price": 620.0,
+     "checked_at": "2026-12-06T12:21:29+00:00",
      "check_on_site": true
     },
     "ret": {
@@ -120,7 +118,7 @@
      "days": 3,
      "nights": 2,
      "in_range": true,
-     "price_pp": 1289,
+     "price_pp": 1328,
      "verified": false,
      "check_site": [
       "Arkia"
@@ -141,7 +139,7 @@
        "IZ 741"
       ],
       "aircraft": "Airbus A320",
-      "price": 620.0,
+      "price": 659.0,
       "currency": "ILS",
       "seller": null,
       "seller_is_airline": null,
@@ -156,9 +154,7 @@
         "Ticket changes for a fee"
        ]
       },
-      "checked_at": "2026-11-26T21:12:53+00:00",
-      "verified_at": "2026-11-26T21:15:40.221904+00:00",
-      "google_price": 620.0,
+      "checked_at": "2026-12-06T12:21:29+00:00",
       "check_on_site": true
      },
      "ret": {

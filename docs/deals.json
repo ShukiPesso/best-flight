@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:11:47+00:00",
+ "generated_at": "2026-12-14T19:51:58+00:00",
  "demo": false,
  "currency": "ILS",
  "family_size": 5,
@@ -11,8 +11,8 @@
   "flex_min_saving_pct": 15
  },
  "window": [
-  "2027-06-13",
-  "2027-07-13"
+  "2027-06-14",
+  "2027-07-14"
  ],
  "shabbat": {
   "arrive_before_candles_hours": 3,
@@ -251,7 +251,7 @@
      "days": 3,
      "nights": 2,
      "in_range": true,
-     "price_pp": 2067,
+     "price_pp": 2060,
      "verified": false,
      "check_site": [
       "Arkia"
@@ -306,26 +306,54 @@
        "LY 328"
       ],
       "aircraft": "Boeing 737",
-      "price": 1072.0,
+      "price": 1065.0,
       "currency": "ILS",
-      "seller": null,
-      "seller_is_airline": null,
+      "seller": "El Al",
+      "seller_is_airline": true,
       "fare_name": null,
       "bags": {
        "personal_item": true,
-       "carry_on": null,
-       "checked": false,
+       "carry_on": true,
+       "checked": null,
        "notes": [
-        "Checked baggage for a fee",
-        "Fare non-refundable, taxes may be refundable",
-        "Ticket changes for a fee"
+        "1 free carry-on"
        ]
       },
-      "checked_at": "2026-11-30T14:10:49+00:00"
+      "checked_at": "2026-11-30T14:10:49+00:00",
+      "verified_at": "2026-12-14T19:52:15.433944+00:00",
+      "google_price": 1072.0,
+      "fares": [
+       {
+        "price": 1065.0,
+        "seller": "El Al",
+        "fare_name": null,
+        "bags": {
+         "personal_item": true,
+         "carry_on": true,
+         "checked": null,
+         "notes": [
+          "1 free carry-on"
+         ]
+        }
+       },
+       {
+        "price": 2700.0,
+        "seller": "Air France",
+        "fare_name": null,
+        "bags": {
+         "personal_item": true,
+         "carry_on": true,
+         "checked": null,
+         "notes": [
+          "1 free carry-on"
+         ]
+        }
+       }
+      ]
      }
     }
    ],
-   "coverage_pct": 58
+   "coverage_pct": 60
   }
  ]
 }

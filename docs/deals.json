@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:51:58+00:00",
+ "generated_at": "2026-12-15T23:37:35+00:00",
  "demo": false,
  "currency": "ILS",
  "family_size": 5,
@@ -11,8 +11,8 @@
   "flex_min_saving_pct": 15
  },
  "window": [
-  "2027-06-14",
-  "2027-07-14"
+  "2027-06-15",
+  "2027-07-15"
  ],
  "shabbat": {
   "arrive_before_candles_hours": 3,
@@ -251,28 +251,26 @@
      "days": 3,
      "nights": 2,
      "in_range": true,
-     "price_pp": 2060,
+     "price_pp": 2074,
      "verified": false,
-     "check_site": [
-      "Arkia"
-     ],
+     "check_site": [],
      "out": {
-      "id": "IZ 741|2027-07-02T10:50",
+      "id": "LY 319|2027-07-05T05:20",
       "provider": "serpapi",
       "dep": "TLV",
       "arr": "CDG",
-      "dep_local": "2027-07-02T10:50",
-      "arr_local": "2027-07-02T14:50",
-      "dep_utc": "2027-07-02T07:50:00+00:00",
-      "arr_utc": "2027-07-02T12:50:00+00:00",
-      "duration_min": 300,
-      "airline": "Arkia",
-      "airline_code": "IZ",
+      "dep_local": "2027-07-05T05:20",
+      "arr_local": "2027-07-05T09:30",
+      "dep_utc": "2027-07-05T02:20:00+00:00",
+      "arr_utc": "2027-07-05T07:30:00+00:00",
+      "duration_min": 310,
+      "airline": "El Al",
+      "airline_code": "LY",
       "flight_numbers": [
-       "IZ 741"
+       "LY 319"
       ],
-      "aircraft": "Airbus A320",
-      "price": 995.0,
+      "aircraft": "Boeing 737",
+      "price": 1115.0,
       "currency": "ILS",
       "seller": null,
       "seller_is_airline": null,
@@ -283,77 +281,48 @@
        "checked": false,
        "notes": [
         "Checked baggage for a fee",
-        "Fare non-refundable, taxes may be refundable",
-        "Ticket changes for a fee"
+        "Full refund for cancellations",
+        "Free change, possible fare difference"
        ]
       },
-      "checked_at": "2026-12-03T02:53:34+00:00",
-      "check_on_site": true
+      "checked_at": "2026-12-05T12:25:03+00:00"
      },
      "ret": {
-      "id": "LY 328|2027-07-04T19:15",
+      "id": "LY 324|2027-07-07T15:35",
       "provider": "serpapi",
       "dep": "CDG",
       "arr": "TLV",
-      "dep_local": "2027-07-04T19:15",
-      "arr_local": "2027-07-05T00:40",
-      "dep_utc": "2027-07-04T17:15:00+00:00",
-      "arr_utc": "2027-07-04T21:40:00+00:00",
-      "duration_min": 265,
+      "dep_local": "2027-07-07T15:35",
+      "arr_local": "2027-07-07T20:55",
+      "dep_utc": "2027-07-07T13:35:00+00:00",
+      "arr_utc": "2027-07-07T17:55:00+00:00",
+      "duration_min": 260,
       "airline": "El Al",
       "airline_code": "LY",
       "flight_numbers": [
-       "LY 328"
+       "LY 324"
       ],
-      "aircraft": "Boeing 737",
-      "price": 1065.0,
+      "aircraft": "Boeing 777",
+      "price": 959.0,
       "currency": "ILS",
-      "seller": "El Al",
-      "seller_is_airline": true,
+      "seller": null,
+      "seller_is_airline": null,
       "fare_name": null,
       "bags": {
        "personal_item": true,
-       "carry_on": true,
-       "checked": null,
+       "carry_on": null,
+       "checked": false,
        "notes": [
-        "1 free carry-on"
+        "Checked baggage for a fee",
+        "Full refund for cancellations",
+        "Free change, possible fare difference"
        ]
       },
-      "checked_at": "2026-11-30T14:10:49+00:00",
-      "verified_at": "2026-12-14T19:52:15.433944+00:00",
-      "google_price": 1072.0,
-      "fares": [
-       {
-        "price": 1065.0,
-        "seller": "El Al",
-        "fare_name": null,
-        "bags": {
-         "personal_item": true,
-         "carry_on": true,
-         "checked": null,
-         "notes": [
-          "1 free carry-on"
-         ]
-        }
-       },
-       {
-        "price": 2700.0,
-        "seller": "Air France",
-        "fare_name": null,
-        "bags": {
-         "personal_item": true,
-         "carry_on": true,
-         "checked": null,
-         "notes": [
-          "1 free carry-on"
-         ]
-        }
-       }
-      ]
+      "checked_at": "2026-12-03T02:53:34+00:00"
      }
     }
    ],
-   "coverage_pct": 60
+   "coverage_pct": 56
   }
  ]
 }

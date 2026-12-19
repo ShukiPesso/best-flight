@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:56:19+00:00",
+ "generated_at": "2026-12-19T09:30:55+00:00",
  "demo": false,
  "currency": "ILS",
  "family_size": 5,
@@ -11,8 +11,8 @@
   "flex_min_saving_pct": 15
  },
  "window": [
-  "2027-06-18",
-  "2027-07-18"
+  "2027-06-19",
+  "2027-07-19"
  ],
  "shabbat": {
   "arrive_before_candles_hours": 3,
@@ -197,28 +197,28 @@
      "days": 3,
      "nights": 2,
      "in_range": true,
-     "price_pp": 1750,
+     "price_pp": 1610,
      "verified": false,
      "check_site": [
       "Arkia"
      ],
      "out": {
-      "id": "IZ 743|2027-06-20T16:30",
+      "id": "IZ 741|2027-06-22T10:30",
       "provider": "serpapi",
       "dep": "TLV",
       "arr": "CDG",
-      "dep_local": "2027-06-20T16:30",
-      "arr_local": "2027-06-20T20:30",
-      "dep_utc": "2027-06-20T13:30:00+00:00",
-      "arr_utc": "2027-06-20T18:30:00+00:00",
+      "dep_local": "2027-06-22T10:30",
+      "arr_local": "2027-06-22T14:30",
+      "dep_utc": "2027-06-22T07:30:00+00:00",
+      "arr_utc": "2027-06-22T12:30:00+00:00",
       "duration_min": 300,
       "airline": "Arkia",
       "airline_code": "IZ",
       "flight_numbers": [
-       "IZ 743"
+       "IZ 741"
       ],
       "aircraft": "Airbus A320",
-      "price": 847.0,
+      "price": 706.0,
       "currency": "ILS",
       "seller": null,
       "seller_is_airline": null,
@@ -233,69 +233,42 @@
         "Ticket changes for a fee"
        ]
       },
-      "checked_at": "2026-12-16T14:43:03+00:00",
+      "checked_at": "2026-12-17T10:16:38+00:00",
       "check_on_site": true
      },
      "ret": {
-      "id": "LY 326|2027-06-22T22:30",
+      "id": "IZ 742|2027-06-24T16:00",
       "provider": "serpapi",
       "dep": "CDG",
       "arr": "TLV",
-      "dep_local": "2027-06-22T22:30",
-      "arr_local": "2027-06-23T04:05",
-      "dep_utc": "2027-06-22T20:30:00+00:00",
-      "arr_utc": "2027-06-23T01:05:00+00:00",
-      "duration_min": 275,
-      "airline": "El Al",
-      "airline_code": "LY",
+      "dep_local": "2027-06-24T16:00",
+      "arr_local": "2027-06-24T21:45",
+      "dep_utc": "2027-06-24T14:00:00+00:00",
+      "arr_utc": "2027-06-24T18:45:00+00:00",
+      "duration_min": 285,
+      "airline": "Arkia",
+      "airline_code": "IZ",
       "flight_numbers": [
-       "LY 326"
+       "IZ 742"
       ],
-      "aircraft": "Boeing 737",
-      "price": 903.0,
+      "aircraft": "Airbus A320",
+      "price": 904.0,
       "currency": "ILS",
-      "seller": "El Al",
-      "seller_is_airline": true,
+      "seller": null,
+      "seller_is_airline": null,
       "fare_name": null,
       "bags": {
        "personal_item": true,
-       "carry_on": true,
-       "checked": null,
+       "carry_on": null,
+       "checked": false,
        "notes": [
-        "1 free carry-on"
+        "Checked baggage for a fee",
+        "Fare non-refundable, taxes may be refundable",
+        "Ticket changes for a fee"
        ]
       },
-      "checked_at": "2026-12-17T10:16:38+00:00",
-      "verified_at": "2026-12-17T10:17:08.145342+00:00",
-      "google_price": 904.0,
-      "fares": [
-       {
-        "price": 903.0,
-        "seller": "El Al",
-        "fare_name": null,
-        "bags": {
-         "personal_item": true,
-         "carry_on": true,
-         "checked": null,
-         "notes": [
-          "1 free carry-on"
-         ]
-        }
-       },
-       {
-        "price": 2379.0,
-        "seller": "Air France",
-        "fare_name": null,
-        "bags": {
-         "personal_item": true,
-         "carry_on": true,
-         "checked": null,
-         "notes": [
-          "1 free carry-on"
-         ]
-        }
-       }
-      ]
+      "checked_at": "2026-12-19T09:30:55+00:00",
+      "check_on_site": true
      }
     }
    ],

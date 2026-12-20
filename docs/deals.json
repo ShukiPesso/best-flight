@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:30:55+00:00",
+ "generated_at": "2026-12-20T09:39:22+00:00",
  "demo": false,
  "currency": "ILS",
  "family_size": 5,
@@ -11,8 +11,8 @@
   "flex_min_saving_pct": 15
  },
  "window": [
-  "2027-06-19",
-  "2027-07-19"
+  "2027-06-20",
+  "2027-07-20"
  ],
  "shabbat": {
   "arrive_before_candles_hours": 3,
@@ -272,7 +272,7 @@
      }
     }
    ],
-   "coverage_pct": 64
+   "coverage_pct": 69
   }
  ]
 }

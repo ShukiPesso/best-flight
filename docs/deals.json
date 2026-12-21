@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:39:22+00:00",
+ "generated_at": "2026-12-21T10:59:54+00:00",
  "demo": false,
  "currency": "ILS",
  "family_size": 5,
@@ -11,8 +11,8 @@
   "flex_min_saving_pct": 15
  },
  "window": [
-  "2027-06-20",
-  "2027-07-20"
+  "2027-06-21",
+  "2027-07-21"
  ],
  "shabbat": {
   "arrive_before_candles_hours": 3,
@@ -24,7 +24,7 @@
  "providers": [
   {
    "name": "serpapi",
-   "searches": 4,
+   "searches": 5,
    "verifies": 0
   }
  ],
@@ -35,31 +35,31 @@
    "country": "צרפת",
    "best": {
     "dest": "CDG",
-    "days": 4,
-    "nights": 3,
+    "days": 3,
+    "nights": 2,
     "in_range": true,
-    "price_pp": 1425,
+    "price_pp": 1610,
     "verified": false,
     "check_site": [
      "Arkia"
     ],
     "out": {
-     "id": "IZ 743|2027-06-20T16:30",
+     "id": "IZ 741|2027-06-22T10:30",
      "provider": "serpapi",
      "dep": "TLV",
      "arr": "CDG",
-     "dep_local": "2027-06-20T16:30",
-     "arr_local": "2027-06-20T20:30",
-     "dep_utc": "2027-06-20T13:30:00+00:00",
-     "arr_utc": "2027-06-20T18:30:00+00:00",
+     "dep_local": "2027-06-22T10:30",
+     "arr_local": "2027-06-22T14:30",
+     "dep_utc": "2027-06-22T07:30:00+00:00",
+     "arr_utc": "2027-06-22T12:30:00+00:00",
      "duration_min": 300,
      "airline": "Arkia",
      "airline_code": "IZ",
      "flight_numbers": [
-      "IZ 743"
+      "IZ 741"
      ],
      "aircraft": "Airbus A320",
-     "price": 847.0,
+     "price": 706.0,
      "currency": "ILS",
      "seller": null,
      "seller_is_airline": null,
@@ -74,18 +74,18 @@
        "Ticket changes for a fee"
       ]
      },
-     "checked_at": "2026-12-16T14:43:03+00:00",
+     "checked_at": "2026-12-17T10:16:38+00:00",
      "check_on_site": true
     },
     "ret": {
-     "id": "IZ 742|2027-06-23T16:00",
+     "id": "IZ 742|2027-06-24T16:00",
      "provider": "serpapi",
      "dep": "CDG",
      "arr": "TLV",
-     "dep_local": "2027-06-23T16:00",
-     "arr_local": "2027-06-23T21:45",
-     "dep_utc": "2027-06-23T14:00:00+00:00",
-     "arr_utc": "2027-06-23T18:45:00+00:00",
+     "dep_local": "2027-06-24T16:00",
+     "arr_local": "2027-06-24T21:45",
+     "dep_utc": "2027-06-24T14:00:00+00:00",
+     "arr_utc": "2027-06-24T18:45:00+00:00",
      "duration_min": 285,
      "airline": "Arkia",
      "airline_code": "IZ",
@@ -93,7 +93,7 @@
       "IZ 742"
      ],
      "aircraft": "Airbus A320",
-     "price": 578.0,
+     "price": 904.0,
      "currency": "ILS",
      "seller": null,
      "seller_is_airline": null,
@@ -108,90 +108,11 @@
        "Ticket changes for a fee"
       ]
      },
-     "checked_at": "2026-12-18T09:56:19+00:00",
+     "checked_at": "2026-12-19T09:30:55+00:00",
      "check_on_site": true
     }
    },
    "options": [
-    {
-     "dest": "CDG",
-     "days": 4,
-     "nights": 3,
-     "in_range": true,
-     "price_pp": 1425,
-     "verified": false,
-     "check_site": [
-      "Arkia"
-     ],
-     "out": {
-      "id": "IZ 743|2027-06-20T16:30",
-      "provider": "serpapi",
-      "dep": "TLV",
-      "arr": "CDG",
-      "dep_local": "2027-06-20T16:30",
-      "arr_local": "2027-06-20T20:30",
-      "dep_utc": "2027-06-20T13:30:00+00:00",
-      "arr_utc": "2027-06-20T18:30:00+00:00",
-      "duration_min": 300,
-      "airline": "Arkia",
-      "airline_code": "IZ",
-      "flight_numbers": [
-       "IZ 743"
-      ],
-      "aircraft": "Airbus A320",
-      "price": 847.0,
-      "currency": "ILS",
-      "seller": null,
-      "seller_is_airline": null,
-      "fare_name": null,
-      "bags": {
-       "personal_item": true,
-       "carry_on": null,
-       "checked": false,
-       "notes": [
-        "Checked baggage for a fee",
-        "Fare non-refundable, taxes may be refundable",
-        "Ticket changes for a fee"
-       ]
-      },
-      "checked_at": "2026-12-16T14:43:03+00:00",
-      "check_on_site": true
-     },
-     "ret": {
-      "id": "IZ 742|2027-06-23T16:00",
-      "provider": "serpapi",
-      "dep": "CDG",
-      "arr": "TLV",
-      "dep_local": "2027-06-23T16:00",
-      "arr_local": "2027-06-23T21:45",
-      "dep_utc": "2027-06-23T14:00:00+00:00",
-      "arr_utc": "2027-06-23T18:45:00+00:00",
-      "duration_min": 285,
-      "airline": "Arkia",
-      "airline_code": "IZ",
-      "flight_numbers": [
-       "IZ 742"
-      ],
-      "aircraft": "Airbus A320",
-      "price": 578.0,
-      "currency": "ILS",
-      "seller": null,
-      "seller_is_airline": null,
-      "fare_name": null,
-      "bags": {
-       "personal_item": true,
-       "carry_on": null,
-       "checked": false,
-       "notes": [
-        "Checked baggage for a fee",
-        "Fare non-refundable, taxes may be refundable",
-        "Ticket changes for a fee"
-       ]
-      },
-      "checked_at": "2026-12-18T09:56:19+00:00",
-      "check_on_site": true
-     }
-    },
     {
      "dest": "CDG",
      "days": 3,
@@ -270,9 +191,88 @@
       "checked_at": "2026-12-19T09:30:55+00:00",
       "check_on_site": true
      }
+    },
+    {
+     "dest": "CDG",
+     "days": 4,
+     "nights": 3,
+     "in_range": true,
+     "price_pp": 1727,
+     "verified": false,
+     "check_site": [
+      "Arkia"
+     ],
+     "out": {
+      "id": "IZ 741|2027-06-24T10:30",
+      "provider": "serpapi",
+      "dep": "TLV",
+      "arr": "CDG",
+      "dep_local": "2027-06-24T10:30",
+      "arr_local": "2027-06-24T14:30",
+      "dep_utc": "2027-06-24T07:30:00+00:00",
+      "arr_utc": "2027-06-24T12:30:00+00:00",
+      "duration_min": 300,
+      "airline": "Arkia",
+      "airline_code": "IZ",
+      "flight_numbers": [
+       "IZ 741"
+      ],
+      "aircraft": "Airbus A320",
+      "price": 737.0,
+      "currency": "ILS",
+      "seller": null,
+      "seller_is_airline": null,
+      "fare_name": null,
+      "bags": {
+       "personal_item": true,
+       "carry_on": null,
+       "checked": false,
+       "notes": [
+        "Checked baggage for a fee",
+        "Fare non-refundable, taxes may be refundable",
+        "Ticket changes for a fee"
+       ]
+      },
+      "checked_at": "2026-12-19T09:30:55+00:00",
+      "check_on_site": true
+     },
+     "ret": {
+      "id": "IZ 744|2027-06-27T22:00",
+      "provider": "serpapi",
+      "dep": "CDG",
+      "arr": "TLV",
+      "dep_local": "2027-06-27T22:00",
+      "arr_local": "2027-06-28T03:45",
+      "dep_utc": "2027-06-27T20:00:00+00:00",
+      "arr_utc": "2027-06-28T00:45:00+00:00",
+      "duration_min": 285,
+      "airline": "Arkia",
+      "airline_code": "IZ",
+      "flight_numbers": [
+       "IZ 744"
+      ],
+      "aircraft": "Airbus A320",
+      "price": 990.0,
+      "currency": "ILS",
+      "seller": null,
+      "seller_is_airline": null,
+      "fare_name": null,
+      "bags": {
+       "personal_item": true,
+       "carry_on": null,
+       "checked": false,
+       "notes": [
+        "Checked baggage for a fee",
+        "Fare non-refundable, taxes may be refundable",
+        "Ticket changes for a fee"
+       ]
+      },
+      "checked_at": "2026-12-20T09:39:22+00:00",
+      "check_on_site": true
+     }
     }
    ],
-   "coverage_pct": 69
+   "coverage_pct": 71
   }
  ]
 }

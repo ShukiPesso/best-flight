@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:03:37+00:00",
+ "generated_at": "2026-12-31T11:24:52+00:00",
  "demo": false,
  "currency": "ILS",
  "family_size": 5,
@@ -12,7 +12,7 @@
  },
  "window": [
   "2027-06-30",
-  "2027-07-30"
+  "2027-07-31"
  ],
  "shabbat": {
   "arrive_before_candles_hours": 3,
